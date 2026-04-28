@@ -1,7 +1,7 @@
-import { motion } from 'framer-motion';
-import { FiMail, FiMapPin, FiPhoneCall } from 'react-icons/fi';
-import SectionHeading from './SectionHeading';
-import styles from './Contact.module.css';
+import { motion } from "framer-motion";
+import { FiMail, FiMapPin, FiPhoneCall } from "react-icons/fi";
+import SectionHeading from "./SectionHeading";
+import styles from "./Contact.module.css";
 
 const Contact = () => {
   return (
@@ -16,9 +16,15 @@ const Contact = () => {
             />
 
             <div className={styles.contactList}>
-              <div><FiMail /> hello@yourdevstudio.com</div>
-              <div><FiPhoneCall /> +91 98765 43210</div>
-              <div><FiMapPin /> Kolkata, India</div>
+              <div>
+                <FiMail /> hello@yourdevstudio.com
+              </div>
+              <div>
+                <FiPhoneCall /> +91 98765 43210
+              </div>
+              <div>
+                <FiMapPin /> Jharkhand, India
+              </div>
             </div>
           </div>
 
@@ -39,11 +45,17 @@ const Contact = () => {
             </label>
             <label>
               Service Needed
-              <input type="text" placeholder="Website development / SEO / Design" />
+              <input
+                type="text"
+                placeholder="Website development / SEO / Design"
+              />
             </label>
             <label>
               Project Details
-              <textarea rows="5" placeholder="Tell me about your project"></textarea>
+              <textarea
+                rows="5"
+                placeholder="Tell me about your project"
+              ></textarea>
             </label>
             <button type="submit">Send Project Inquiry</button>
           </motion.form>

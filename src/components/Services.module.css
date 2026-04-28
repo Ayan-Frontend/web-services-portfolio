@@ -1,0 +1,9 @@
+.services { padding: 6rem 0; }
+.grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.3rem; }
+.card { position: relative; padding: 2rem 1.5rem; border-radius: 26px; background: linear-gradient(180deg, color-mix(in srgb, var(--surface-strong) 92%, transparent), color-mix(in srgb, var(--surface) 84%, transparent)); border: 1px solid var(--border); overflow: hidden; }
+.card::before { content: ''; position: absolute; inset: auto -20% -50% 30%; height: 180px; background: radial-gradient(circle, rgba(34,211,238,0.16), transparent 60%); }
+.card h3 { position: relative; margin: 0 0 0.8rem; font-size: 1.35rem; }
+.card p { position: relative; margin: 0; color: var(--muted); line-height: 1.8; }
+.iconWrap { width: 58px; height: 58px; border-radius: 18px; display: grid; place-items: center; margin-bottom: 1.1rem; background: linear-gradient(135deg, var(--primary), var(--accent)); color: white; font-size: 1.35rem; box-shadow: var(--shadow); }
+@media (max-width: 980px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,5 @@
+.wrapper { max-width: 760px; margin-bottom: 3rem; }
+.center { margin-inline: auto; text-align: center; }
+.eyebrow { display: inline-flex; padding: 0.45rem 0.9rem; border-radius: 999px; background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--primary); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 1rem; }
+.title { font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05; margin: 0 0 1rem; }
+.text { margin: 0; color: var(--muted); font-size: 1.05rem; line-height: 1.8; }
